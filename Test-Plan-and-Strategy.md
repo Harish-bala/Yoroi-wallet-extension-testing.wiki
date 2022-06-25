@@ -12,3 +12,17 @@ The objective of functional testing is to make sure that the whole software prod
 * There are no show-stopping errors.
 * All the errors of high priority and severity are fixed.
 * The test results are evaluated, discussed and approved.
+
+# Test Procedure
+Test procedure assumes the next points:
+* Reporting of found software bugs.
+Various aspects of the tested software should be checked; this requires executing of different testing types
+* Functional Testing
+* UI Testing
+* Usability Testing
+* Compatibility Testing (4 modern web browsers and devices)
+* Regression testing
+
+# Bug Reports
+Bug reports are created in order to provide the development team and the project managers with exhaustive information about the discovered defects. They must be helpful in determining causes of the errors and correcting them.
+
