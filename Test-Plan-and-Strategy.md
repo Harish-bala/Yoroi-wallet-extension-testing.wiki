@@ -26,3 +26,23 @@ Various aspects of the tested software should be checked; this requires executin
 # Bug Reports
 Bug reports are created in order to provide the development team and the project managers with exhaustive information about the discovered defects. They must be helpful in determining causes of the errors and correcting them.
 
+# Test Cases
+## Browser extention
+Test The https://yoroi-wallet.com/#/ page is loading without errors 
+## Download
+Test all downloads for diffrent browser extentios are downloadable or not
+## Install Extention
+Downloaded file should be installed without erorrs
+## Language selection 
+Test Language dropdown selection, CTA content etc.
+## Terms of Service Agreement
+Test content like font, allignment, etc. And check box and CTA functionality.
+## CARDANO PAYMENT URLS
+Test page load, content and CTA
+## Create Wallet
+Test "PICK A CURRENCY OR PLATFORM" popup window like dropdowns, scrollbar, logos, fonts etc
+## CREATE WALLET
+All text field need to be tested with negitive senarios, error messages, fonts and allignments.
+## Main Dashboard
+Test Page load images, fonts logos dropdwns, scrollbar etc.
+
