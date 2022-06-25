@@ -14,4 +14,23 @@ This Test Plan document for the A project supports the following objectives:
 
 The results of test execution will be sent to the customer as reports. All found bugs will be tracked using the JIRA bug tracker
 
+# Scope of project
+## Scope of web Extention
+Testing of A is in the scope of this test plan. The following components and
+functions would be tested:
+When you install the Yoroi browser extension and start it for the first time, it goes through a few initial steps: 
+1. Language selection,
+1. Terms of service, 
+1. Level of interface complexity (choose “Simple”), 
+1. Payments URL permissions (skip it); then it will display the 
+1. Initial wallet creation screen with few options, 
+1. Login and password recovery
+
+Follow all the steps through the wallet creation until you end up on the main dashboard
+
+
+
+
+
+
 
